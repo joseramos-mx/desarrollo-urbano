@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+/* Modo oscuro controlado por la clase .dark en <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Colores que cambian entre tema claro y oscuro (valores en :root y .dark) */
+@theme inline {
+  --font-sans: var(--font-noto-sans), system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), Georgia, serif;
+
+  --color-superficie: var(--superficie);
+  --color-fondo: var(--fondo);
+  --color-fondo-suave: var(--fondo-suave);
+  --color-mapa: var(--mapa);
+  --color-linea: var(--linea);
+  --color-linea-suave: var(--linea-suave);
+  --color-campo: var(--campo);
+
+  --color-tinta: var(--tinta);
+  --color-tinta-2: var(--tinta-2);
+  --color-tinta-3: var(--tinta-3);
+  --color-tinta-4: var(--tinta-4);
+
+  --color-titulo: var(--titulo);
+  --color-acento: var(--acento);
+  --color-seleccion: var(--seleccion);
+
+  --color-subido: var(--subido);
+  --color-proceso: var(--proceso);
+  --color-municipalizado: var(--municipalizado);
+  --color-subido-fondo: var(--subido-fondo);
+  --color-subido-tinta: var(--subido-tinta);
+  --color-proceso-fondo: var(--proceso-fondo);
+  --color-proceso-tinta: var(--proceso-tinta);
+  --color-municipalizado-fondo: var(--municipalizado-fondo);
+  --color-municipalizado-tinta: var(--municipalizado-tinta);
+}
+
+/* Colores fijos (iguales en ambos temas) */
+@theme {
+  --color-azul-950: #0b2c5c;
+  --color-azul-700: #0a4fa0;
+  --color-azul-300: #6e9bd8;
+}
+
+:root {
+  color-scheme: light;
+  --superficie: #ffffff;
+  --fondo: #f4f6fa;
+  --fondo-suave: #f7f9fc;
+  --mapa: #e8ecf1;
+  --linea: #d5dce6;
+  --linea-suave: #e3e8ef;
+  --campo: #c3ccd9;
+
+  --tinta: #151b24;
+  --tinta-2: #38404b;
+  --tinta-3: #4f5763;
+  --tinta-4: #5e6673;
+
+  --titulo: #0b2c5c;
+  --acento: #0a4fa0;
+  --seleccion: #e6eef8;
+
+  --subido: #64748b;
+  --proceso: #b7791f;
+  --municipalizado: #235b4e;
+  --subido-fondo: #eef1f5;
+  --subido-tinta: #3b4656;
+  --proceso-fondo: #f8eedc;
+  --proceso-tinta: #7a4f10;
+  --municipalizado-fondo: #e1eeea;
+  --municipalizado-tinta: #1a463c;
+}
+
+.dark {
+  color-scheme: dark;
+  --superficie: #121a26;
+  --fondo: #0b111b;
+  --fondo-suave: #172131;
+  --mapa: #1a2330;
+  --linea: #2c394b;
+  --linea-suave: #223042;
+  --campo: #3d4b5f;
+
+  --tinta: #e8edf4;
+  --tinta-2: #c9d2de;
+  --tinta-3: #a9b4c3;
+  --tinta-4: #98a4b4;
+
+  --titulo: #d4e3f7;
+  --acento: #8db8ee;
+  --seleccion: #17304f;
+
+  --subido: #8d9bb0;
+  --proceso: #d39a45;
+  --municipalizado: #4aa88f;
+  --subido-fondo: #222b37;
+  --subido-tinta: #c5cdd8;
+  --proceso-fondo: #3a2a12;
+  --proceso-tinta: #f0c27a;
+  --municipalizado-fondo: #12302a;
+  --municipalizado-tinta: #8fd1bf;
+}
+
+body {
+  background: var(--fondo);
+  color: var(--tinta);
+}
